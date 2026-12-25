@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+android/app/build/
+android/build/
+android/.gradle/
+*.apk
+.env*.local
+android-native/app/build/
+android-native/local.properties
+android-native/supabase.properties
+android-native/signing/
+*.keystore
+*.jks
